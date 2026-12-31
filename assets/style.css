@@ -66,15 +66,9 @@ h1 { font-size: clamp(2.9rem, 1.6rem + 5.6vw, 5.5rem); line-height: 1; font-weig
 html[lang="ar"] h1 { letter-spacing: 0; line-height: 1.15; }
 .lead { max-width: 30ch; margin-top: 1.25rem; font-size: clamp(1.2rem, 1.05rem + 0.7vw, 1.5rem); line-height: 1.45; text-wrap: balance; }
 html[lang="ar"] .lead { line-height: 1.7; }
-.button {
-  display: inline-flex; align-items: center; justify-content: center;
-  min-height: 3.5rem; margin-top: 1.75rem; padding: 0.75rem 1.75rem;
-  border-radius: 0.875rem; background: var(--butter); color: var(--navy-deep);
-  font-weight: 700; font-size: 1.125rem; text-decoration: none;
-  transition: background-color 150ms;
-}
-.button:hover { background: #fff; }
-.button:active { background: #fcd34d; }
+/* Official Google Play badge: never recoloured or cropped; clear space is at least a quarter of its height. */
+.badge { display: block; width: fit-content; margin-top: 1.75rem; border-radius: 0.5rem; }
+.badge img { width: auto; height: 4rem; }
 .fine { max-width: 40ch; margin-top: 1.25rem; color: var(--sky); font-size: 1rem; }
 
 /* The phone runs off the bottom of the navy field; a grade alert lands on it. */
@@ -132,6 +126,8 @@ dd { max-width: 60ch; color: var(--ink-soft); }
   .see { grid-template-columns: 22rem 1fr; gap: 5rem; align-items: center; }
   .see > img { margin-inline: 0; }
 }
+
+.faq dl { max-width: 52rem; margin-top: 2rem; }
 
 .notice { padding: clamp(1.5rem, 4vw, 3rem); border: 1px solid var(--notice-line); border-radius: 1.25rem; background: var(--notice); color: var(--notice-ink); }
 .notice h2 { font-size: clamp(1.4rem, 1.2rem + 1vw, 1.875rem); }
